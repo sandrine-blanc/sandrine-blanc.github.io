@@ -16,17 +16,18 @@
     nav .brand { font-size:1.05rem; margin-right:auto; text-decoration:none; color:var(--ink); }
     nav a.item { color:var(--muted); text-decoration:none; font-size:.95rem; }
     nav a.item:hover, nav a.item[aria-current="page"] { color:var(--ink); border-bottom:1px solid var(--ink); }
-    h1 { font-size:2.1rem; font-weight:normal; margin:0 0 .3rem; letter-spacing:-.01em; }
-    h2 { font-size:1.15rem; font-weight:normal; text-transform:uppercase; letter-spacing:.12em;
-      color:var(--muted); margin:3rem 0 1.2rem; padding-bottom:.4rem; border-bottom:1px solid var(--line); }
-    .role { color:var(--muted); font-style:italic; margin:0 0 2rem; }
+    h1 { font-size:2.1rem; font-weight:normal; margin:0 0 2rem; letter-spacing:-.01em; }
     p { margin:0 0 1.1rem; }
     a { color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(122,46,46,.25); }
     a:hover { border-bottom-color:var(--accent); }
-    address { font-style:normal; margin-bottom:1.4rem; }
+    address { font-style:normal; margin-bottom:1.4rem; line-height:1.8; }
     .links { margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--line); font-size:.95rem; }
     .links a { margin-right:16px; }
     .muted { color:var(--muted); font-size:.95rem; }
+    main.wrap { padding-bottom:0; }
+    footer { border-top:1px solid var(--line); margin-top:4rem; padding:1.2rem 0 2rem;
+      font-size:.85rem; color:var(--muted); }
+    footer .wrap { padding-top:0; padding-bottom:0; }
     @media (max-width:560px) { body{font-size:17px;} h1{font-size:1.7rem;} nav .wrap{gap:6px 14px;} }
   </style>
 </head>
@@ -65,6 +66,10 @@
   </div>
 
 </main>
+
+<footer>
+  <div class="wrap">© 2026 Sandrine Blanc</div>
+</footer>
 
 </body>
 </html>
