@@ -4,7 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About — Sandrine Blanc</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+    :root { --ink:#1a1a1a; --muted:#6b6b6b; --line:#e2e0dc; --bg:#fdfdfc; --accent:#7a2e2e; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink);
+      font-family:Georgia,"Times New Roman",serif; font-size:18px; line-height:1.65; }
+    .wrap { max-width:720px; margin:0 auto; padding:0 24px 80px; }
+    nav { border-bottom:1px solid var(--line); margin-bottom:56px; }
+    nav .wrap { padding-top:20px; padding-bottom:20px; display:flex;
+      flex-wrap:wrap; gap:8px 20px; align-items:baseline; }
+    nav .brand { font-size:1.05rem; margin-right:auto; text-decoration:none; color:var(--ink); }
+    nav a.item { color:var(--muted); text-decoration:none; font-size:.95rem; }
+    nav a.item:hover, nav a.item[aria-current="page"] { color:var(--ink); border-bottom:1px solid var(--ink); }
+    h1 { font-size:2.1rem; font-weight:normal; margin:0 0 .3rem; letter-spacing:-.01em; }
+    h2 { font-size:1.15rem; font-weight:normal; text-transform:uppercase; letter-spacing:.12em;
+      color:var(--muted); margin:3rem 0 1.2rem; padding-bottom:.4rem; border-bottom:1px solid var(--line); }
+    .role { color:var(--muted); font-style:italic; margin:0 0 2rem; }
+    p { margin:0 0 1.1rem; }
+    a { color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(122,46,46,.25); }
+    a:hover { border-bottom-color:var(--accent); }
+    ul.plain { list-style:none; padding:0; margin:0; }
+    ul.plain li { margin-bottom:.9rem; }
+    .area strong { display:block; }
+    .area span { color:var(--muted); font-size:.97rem; }
+    .links { margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--line); font-size:.95rem; }
+    .links a { margin-right:16px; }
+    .muted { color:var(--muted); font-size:.95rem; }
+    .intro { display:flex; gap:26px; align-items:flex-start; margin-bottom:2.2rem; }
+    .intro img.portrait { width:160px; height:160px; flex:0 0 160px; border-radius:8px; object-fit:cover; }
+    main.wrap { padding-bottom:0; }
+    footer { border-top:1px solid var(--line); margin-top:4rem; padding:1.2rem 0 2rem;
+      font-size:.85rem; color:var(--muted); }
+    footer .wrap { padding-top:0; padding-bottom:0; }
+    @media (max-width:560px) {
+      body { font-size:17px; } h1 { font-size:1.7rem; } nav .wrap { gap:6px 14px; }
+      .intro { flex-direction:column; gap:18px; }
+      .intro img.portrait { width:130px; height:130px; flex:none; }
+    }
+  </style>
 </head>
 <body>
 
@@ -21,30 +58,36 @@
 
 <main class="wrap">
 
-  <h1>About</h1>
-  <p class="role">Associate Professor of Business Ethics, INSEEC Grande École, Paris</p>
+  <div class="intro">
+    <img class="portrait" src="portrait.jpg" alt="Sandrine Blanc">
+    <div>
+      <h1>About</h1>
+      <p class="role">Associate Professor of Business Ethics, INSEEC Grande École, Paris<br>
+      Section Editor, <em>Journal of Business Ethics</em></p>
+    </div>
+  </div>
 
-  <p>Sandrine Blanc is Associate Professor of Business Ethics at INSEEC Grande École in
-  Paris, where she has taught since 2012. Her research lies at the intersection of
+  <p>I am Associate Professor of Business Ethics at INSEEC Grande École in
+  Paris, where I have taught since 2012. My research lies at the intersection of
   political philosophy and business ethics. Drawing on theories of justice, and on
-  Rawlsian liberal egalitarianism in particular, she asks how firms can be justified to
+  Rawlsian liberal egalitarianism in particular, I ask how firms can be justified to
   the people they affect, and what this implies for corporate governance, workers'
   rights and the purpose of the corporation.</p>
 
-  <p>Her articles have appeared in <em>Business Ethics Quarterly</em>, the
+  <p>My articles have appeared in <em>Business Ethics Quarterly</em>, the
   <em>Journal of Business Ethics</em>, <em>Economics and Philosophy</em>,
   <em>Œconomia</em>, the <em>Revue Française de Gestion</em> and the
-  <em>Revue de Philosophie Économique</em>. She is Section Editor of the
+  <em>Revue de Philosophie Économique</em>. I am Section Editor of the
   <em>Journal of Business Ethics</em> (section "Political Theory and Business Ethics")
   and a member of the editorial board of <em>Business Ethics Quarterly</em>, which gave
-  her its Outstanding Reviewer Award in 2025. She is a board member of EBEN France, an
+  me its Outstanding Reviewer Award in 2025. I am a board member of EBEN France, an
   associate member of the Hoover Chair of Economic and Social Ethics (UCLouvain), and a
   member of the ethics and supervisory committee of Ecofi Investissement. From 2022 to
-  2025 she took part in the ANR research project OSMosis, an observatory of French
+  2025 I took part in the ANR research project OSMosis, an observatory of French
   purpose-driven companies (<em>sociétés à mission</em>).</p>
 
-  <p>Before joining INSEEC she was a postdoctoral fellow at ESSEC, an assistant professor
-  at KU Leuven, and a visiting researcher at the Wharton School. She also worked as a
+  <p>Before joining INSEEC I was a postdoctoral fellow at ESSEC, an assistant professor
+  at KU Leuven, and a visiting researcher at the Wharton School. I also worked as a
   strategy and management consultant (Bain &amp; Company, Secafi Alpha, Opportunity
   Links).</p>
 
@@ -52,8 +95,8 @@
   <ul class="plain">
     <li class="area"><strong>PhD in Philosophy, 2011</strong>
       <span>Université Paris IV – Sorbonne. Supervisor: Alain Renaut.</span></li>
-    <li class="area"><strong>MA, 1999</strong>
-      <span>Lancaster University.</span></li>
+    <li class="area"><strong>MA in Organisational Analysis and Behaviour, 1999</strong>
+      <span>Lancaster University. Distinction.</span></li>
     <li class="area"><strong>Diplôme Grande École, 1995–2000</strong>
       <span>ESCP Europe.</span></li>
   </ul>
@@ -91,6 +134,10 @@
   </div>
 
 </main>
+
+<footer>
+  <div class="wrap">© 2026 Sandrine Blanc</div>
+</footer>
 
 </body>
 </html>
